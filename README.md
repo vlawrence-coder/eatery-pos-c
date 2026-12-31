@@ -16,7 +16,8 @@ A console-based Point-of-Sale (POS) ordering and billing application written in 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/vlawrence-coder/eatery-pos-c.git  cd eatery-pos-c
+   git clone https://github.com/vlawrence-coder/eatery-pos-c.git
+   cd eatery-pos-c
    ```
    
 
